@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/patch-chem/static/css/main.e6c13ad2.css",
+    "main.js": "/patch-chem/static/js/main.c7c07848.js",
+    "static/js/453.996abad5.chunk.js": "/patch-chem/static/js/453.996abad5.chunk.js",
+    "index.html": "/patch-chem/index.html",
+    "main.e6c13ad2.css.map": "/patch-chem/static/css/main.e6c13ad2.css.map",
+    "main.c7c07848.js.map": "/patch-chem/static/js/main.c7c07848.js.map",
+    "453.996abad5.chunk.js.map": "/patch-chem/static/js/453.996abad5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.c7c07848.js"
+  ]
+}
